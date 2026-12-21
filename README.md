@@ -6,6 +6,8 @@
 
 ![译 图标](design/icon_preview_round.png)
 
+[日本語版 README →](README.ja.md)
+
 ## 它做什么
 
 - 选一张图片（菜单、海报、告示、商品包装、聊天截图）→ 本机离线 OCR → 词义 / 整句翻译 → 在原图上覆盖译文。
