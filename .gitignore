@@ -1,0 +1,26 @@
+# Android build / IDE
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.iml
+
+# local deliverables / test outputs
+dist/
+
+# 大文件：不放 git，放 GitHub Release（见 README「自行构建」）
+android/app/src/main/assets/dict.db
+android/app/src/main/assets/zhja/encoder_model_int8.onnx
+android/app/src/main/assets/zhja/decoder_model_int8.onnx
+android/app/src/main/assets/zhja/spm_zh.json
+
+# misc
+*.log
+.DS_Store
+Thumbs.db
+
+# python
+__pycache__/
+*.pyc
